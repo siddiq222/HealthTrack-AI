@@ -101,7 +101,7 @@ The trained model and Label Encoder are saved using Joblib and loaded by the Str
 ## 7. Project Structure
 
 ```text
-HealthTrack-AI/
+symptomps_task/
 │
 ├── data/
 │   ├── generate_dataset.py
@@ -149,13 +149,13 @@ HealthTrack-AI/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/siddiq222/HealthTrack-AI
 ```
 
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd HealthTrack-AI
+cd symptomps_task
 ```
 
 ### Step 3: Create a Virtual Environment
