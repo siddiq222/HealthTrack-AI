@@ -1,0 +1,4 @@
+timestamp,selected_symptoms,condition_1,confidence_1,condition_2,confidence_2,condition_3,confidence_3
+2026-12-01 18:53:52.892023,"fever, cough, headache, fatigue",Influenza,53.15013753188737,COVID-19,33.67323592830174,Dengue Fever,5.217117908799019
+2026-12-01 18:58:13.813063,"fever, cough, headache, fatigue, joint_pain, dizziness, stuffy_nose, facial_pressure, muscle_weakness",Sinusitis,83.95022689617349,Influenza,5.187147648868883,Dengue Fever,4.578846867597918
+2026-12-01 20:01:34.612161,"chills, nausea, vomiting",Gastroenteritis,61.38935729692948,Migraine,33.333387994258615,Urinary Tract Infection,1.6649825244867376
